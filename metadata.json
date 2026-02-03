@@ -1,0 +1,5 @@
+{
+  "name": "MoroccoJob AI Agent",
+  "description": "An intelligent AI job search agent designed for Moroccan and international markets. It parses your CV, scans job boards via Google Search grounding, and provides a 5-star match rating for every posting.",
+  "requestFramePermissions": []
+}
